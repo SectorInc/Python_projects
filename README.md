@@ -64,12 +64,12 @@ python grade_calculator.py
 
 ## 🚀 How to Run
 
-Clone the repo and run any file directly:
+Clone the repository and try the grade calculator. Enter a name, a score from 0 to 100, and then `n` to finish. To try another project, run `python atm_system.py` or `python expense_tracker.py` from the same directory.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/python-projects.git
-cd python-projects
-python property_listing_manager.py
+git clone https://github.com/SectorInc/Python_projects.git
+cd Python_projects
+python grade_calculator.py
 ```
 
 ---
